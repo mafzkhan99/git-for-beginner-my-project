@@ -1,4 +1,4 @@
-Welcome to MyProject!
+Welcome to 'Git basic commands' MyProject!
 
-Author:Afzaal
+Author:Muhammad Afzaal Khan
 Twitter:@Afzaalkhan
